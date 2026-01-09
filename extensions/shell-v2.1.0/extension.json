@@ -1,0 +1,9 @@
+{
+  "id": "shell",
+  "name": "Shell Scripts (Bash)",
+  "version": "2.1.0",
+  "description": "Shell 脚本支持（bash-language-server）",
+  "languages": ["shellscript"],
+  "entry": "server/node_modules/.bin/bash-language-server",
+  "command": ["node", "server/node_modules/.bin/bash-language-server", "start", "--stdio"]
+}

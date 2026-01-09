@@ -1,0 +1,9 @@
+{
+  "id": "python",
+  "name": "Python",
+  "version": "2.1.0",
+  "description": "Python 支持（pyright）",
+  "languages": ["python"],
+  "entry": "server/node_modules/.bin/pyright-langserver",
+  "command": ["node", "server/node_modules/.bin/pyright-langserver", "--stdio"]
+}

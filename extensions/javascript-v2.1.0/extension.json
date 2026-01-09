@@ -1,0 +1,9 @@
+{
+  "id": "javascript",
+  "name": "JavaScript & TypeScript",
+  "version": "2.1.0",
+  "description": "JavaScript/TypeScript 支持",
+  "languages": ["javascript", "typescript", "javascriptreact", "typescriptreact"],
+  "entry": "server/node_modules/javascript-typescript-langserver/lib/server.js",
+  "command": ["node", "server/node_modules/javascript-typescript-langserver/lib/server.js", "--stdio"]
+}

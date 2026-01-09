@@ -1,0 +1,9 @@
+{
+  "id": "web-languages",
+  "name": "HTML/CSS/JSON",
+  "version": "2.1.0",
+  "description": "HTML/CSS/JSON 支持（从 VSCode 提取）",
+  "languages": ["html", "css", "scss", "less", "json", "jsonc"],
+  "entry": "server/node_modules/.bin/vscode-html-language-server",
+  "command": ["node", "server/node_modules/.bin/vscode-html-language-server", "--stdio"]
+}
